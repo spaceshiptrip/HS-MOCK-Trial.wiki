@@ -1,4 +1,4 @@
-Yes, the **prosecutor** can emphasize new stipulations or build arguments using the evidence and affidavits. Here’s a summary of additional points the **prosecution** could present as new or bolstered stipulations:
+Here’s a summary of additional points the **prosecution** could present as new or bolstered stipulations:
 
 ---
 
